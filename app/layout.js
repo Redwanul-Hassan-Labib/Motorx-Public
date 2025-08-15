@@ -31,7 +31,6 @@ export const metadata = {
 export default function RootLayout({ children }) {
     return (
         <html lang="en">
-            <body className={`body counter-scroll ${dm.variable} ${jakarta.variable}`}>{children}</body>
         </html>
     )
 }
